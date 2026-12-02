@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Madina minimalist dark purple desk setup" width="100%" />
+  <img src="./gemini-svg.svg" alt="Madina minimalist dark purple desk setup" width="100%" />
 </div>
 
 <br/>
