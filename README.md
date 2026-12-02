@@ -6,11 +6,6 @@
 
 <div align="center">
 
-### `// hi, i'm madina`
-
-*curious about how systems think, how interfaces feel, and everything in between.*  
-*exploring code quietly, building steadily, and letting curiosity lead the way.*
-
 </div>
 
 ---
