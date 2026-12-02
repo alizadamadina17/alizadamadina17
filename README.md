@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
+  <img src="./banner.svg" alt="Madina minimalist dark purple desk setup" width="100%" />
+</div>
 
-<!--
-**alizadamadina17/alizadamadina17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `// hi, i'm madina`
+
+*curious about how systems think, how interfaces feel, and everything in between.*  
+*exploring code quietly, building steadily, and letting curiosity lead the way.*
+
+</div>
+
+---
+
+### `01 · background`
+
+```yaml
+education:
+  bachelor: "Computer Engineering — ASOIU"
+  master:   "Computer Systems & Networks (in progress)"
+  bootcamp: "Full Stack Developer — Code for Future"
+
+experience:
+  internship: "Game Developer Intern — SpiritElf"
+
+mindset:
+  mode: "continuous learning & open exploration"
